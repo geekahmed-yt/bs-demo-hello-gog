@@ -1,0 +1,8 @@
+site_name: bs-demo-hello-gog
+site_description: Here is the go hello
+
+nav:
+  - Home: index.md
+
+plugins:
+  - techdocs-core

@@ -1,0 +1,14 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: bs-demo-hello-gog
+  description: Here is the go hello
+  annotations:
+    github.com/project-slug: geekahmed-yt/bs-demo-hello-gog
+    backstage.io/techdocs-ref: dir:.
+  tags:
+    - go
+spec:
+  type: service
+  lifecycle: experimental
+  owner: user:default/geekahmed
